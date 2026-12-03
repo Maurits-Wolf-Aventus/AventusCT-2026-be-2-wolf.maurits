@@ -1,0 +1,22 @@
+Kleine oefening
+
+Twee verbeteringen:
+1. n, p en t heten nu naam, punten en totaal. Je ziet meteen wat erin zit.
+2. De loop springt 4 spaties in en er staan spaties rond = en +. Dat leest rustiger.
+
+Uitvoer is hetzelfde: de naam en 60.
+
+Challenge
+
+Vijf verbeteringen:
+1. CheckScore heet check_score, want functies schrijf je in snake_case.
+2. n, a, t en s heten speler, scores, totaal en score.
+3. Elke inspringing is 4 spaties.
+4. Er staan spaties rond = en >=, en lege regels tussen de stukken.
+5. Het getal 60 staat in de constante GRENS, met een comment erbij.
+
+Uitvoer is hetzelfde:
+45 Oefenen
+80 Gehaald
+60 Gehaald
+en daarna de spelernaam met Totaal: 185.
